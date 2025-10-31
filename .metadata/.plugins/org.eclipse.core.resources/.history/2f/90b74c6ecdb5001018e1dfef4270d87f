@@ -1,0 +1,25 @@
+package cadenasCaracteres;
+
+import java.util.Scanner;
+
+public class expresionesRegulares {
+	public static void main (String args[]) {
+		
+		Scanner entradaTeclado = new Scanner(System.in);
+		String dni;
+		
+		
+		do {
+			System.out.println("indique el dni: ");
+			dni=entradaTeclado.nextLine();
+		
+		}while (dni=="[0-9{8}[A-Z]");
+		
+		
+		System.out.println("perfe");
+			
+		
+		
+		entradaTeclado.close();
+	}
+}

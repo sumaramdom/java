@@ -1,0 +1,41 @@
+/*
+ * autor: Antonio Villalba Gordillo
+ * fecha:31/10/25
+ *un programa que cuenta cuantas As, Es, Is...
+ */
+package Ejercicio4;
+
+import java.util.Scanner;
+
+public class Ejercicio4 {
+	public static void main (String args[]) {
+		
+		Scanner entradaTeclado = new Scanner(System.in);
+		String texto;
+		int cantA=0;
+		int cantE=0;
+		int cantI=0;
+		int cantO=0;
+		int cantU=0;
+		
+		
+		
+		
+	
+		System.out.println("inserte texto: ");
+		texto=entradaTeclado.nextLine();
+		texto=texto.toUpperCase();
+		//aqui me he quedado  (ademas hay que recorrerlo con un for y un .leng)
+		
+
+		
+		System.out.println("cantidad de 'A's: ");
+	
+		
+
+		
+		
+		entradaTeclado.close();
+	}
+
+}

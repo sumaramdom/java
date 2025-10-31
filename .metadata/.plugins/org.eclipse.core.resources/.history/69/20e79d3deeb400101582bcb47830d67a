@@ -1,0 +1,49 @@
+/*
+ * autor: Antonio Villalba Gordillo
+ * fecha:29/10/2025
+ * un programa 
+ */
+package Ejercicio2;
+
+import java.util.Scanner;
+
+public class Ejercicio2 {
+	public static void main (String args[]) {
+		Scanner entradaTeclado = new Scanner(System.in);
+		
+		
+		//DECLARACION DE VARIABLES
+		final double FITNESS=10;
+		final double YOGA=15;
+		final double MUSCULACION=20;
+		
+		int menu =0;
+		
+		
+		//RECOJEMOS EL VALOR DE LAS VARIABLES
+		System.out.println("EJERCICIO 2: GESTION DE UN GIMNASIO");
+		System.out.println("-----------------------------------");
+		
+		System.out.println("TIPOS DE MATRICULAS: 1. FITTNES - 2. YOGA - 3. MUSCULACION");
+		System.out.println("precio de la matricula tipo 1 (FITNESS): "+FITNESS);
+		System.out.println("precio de la matricula tipo 2 (YOGA): "+YOGA);
+		System.out.println("precio de la matricula tipo 3 (MUSCULACION): "+MUSCULACION);
+		
+		
+		//CAJA DE MENU
+		do {
+			System.out.println("1. calcular PVP de cada matricula");
+			System.out.println("2. aplicar oferta a un tipo de matricula (sin IVA)");
+			System.out.println("3. calcular el improte total de matriculas realizadas (sin IVA)");
+			System.out.println("4. salir");
+			System.out.print("seleccione una oppcion");
+			menu=entradaTeclado.nextInt();
+		} while (menu!=4);
+		
+		
+		
+		
+		entradaTeclado.close();
+	}
+
+}

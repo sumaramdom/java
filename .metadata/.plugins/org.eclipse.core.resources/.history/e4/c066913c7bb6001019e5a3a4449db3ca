@@ -1,0 +1,32 @@
+package cadenasCaracteres;
+
+import java.util.Scanner;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class expresionesRegulares {
+	public static void main (String args[]) {
+		
+		Scanner entradaTeclado = new Scanner(System.in);
+		String dni;
+		Pattern patron= Pattern.compile("[0-9]{8}[A-Z]");
+		
+		
+		//do {
+			System.out.println("indique el dni: ");
+			dni=entradaTeclado.nextLine();
+		
+		//}while (dni!="[0-9]{8}[A-Z]");// no funciona ahi donde lo ves
+			
+			if (dni.matches()) {
+				System.out.println("el dni es correcto");
+			}else {
+				System.out.println("el dni no es correcto");
+			}
+		
+		
+		
+		
+		entradaTeclado.close();
+	}
+}

@@ -1,0 +1,34 @@
+/*
+ * autor: Antonio Villalba Gordillo
+ * fecha:21/10/25
+ * un array bidimensional alumnos*notas cuales resultados se pedira por teclado, ademas se la nota maxima, la minima y la media de cada alumno
+ */
+package Ejercicio4;
+
+import java.util.Scanner;
+
+public class Ejercicio4 {
+	public static void main (String args[]) {
+		Scanner entradaTeclado = new Scanner(System.in);
+		final int ALUMNOS=4;
+		final int RESULT=5;
+		double[][] notas = new double[ALUMNOS][RESULT];
+	
+		
+		for(int i=0;i<ALUMNOS;i++) {
+			for(int j=0;j<RESULT;j++) {
+				System.out.println("indique nota "+(j)+" de alumno "+j);
+				notas[i][j]=entradaTeclado.nextDouble();
+			
+			}
+		}
+		for(int i=0;i<ALUMNOS;i++) {
+			for(int j=0;j<RESULT;j++) {
+				System.out.println(+(i+1)+"*"+(1+j)+"="+notas[i][j]);
+				
+			}
+		}
+		
+	}
+
+}

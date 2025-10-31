@@ -1,0 +1,33 @@
+package Ejercicio1;
+
+import java.util.Scanner;
+
+public class Ejercicio1 {
+	public static void main (String args[]) {
+		
+		Scanner entradaTeclado = new Scanner(System.in);
+		String texto;
+		
+		
+		
+		
+	
+		System.out.println("ponga un texto: ");
+		texto=entradaTeclado.nextLine();
+		// hay que utilizar el split
+		
+		String [] palabras =texto.split(" ");
+		//palabras= new int[texto.];
+		for (int i =0;i<palabras.length;i++) {
+		
+			System.out.println(palabras[i]);
+		
+		}
+		
+		//System.out.println("perfe");
+		//System.out.println(palabras[0]);
+		
+		
+		entradaTeclado.close();
+	}
+}

@@ -1,0 +1,60 @@
+/*
+ * autor: Antonio Villalba Gordillo
+ * fecha:21/10/25
+ * un programa que el usuario pondra si es hombre o mujer y poner su salario, ademas se guardara en una sola matriz, por ultimo se mostrara todo en pantalla
+ */
+package Ejercicio5;
+
+import java.util.Scanner;
+
+public class Ejercicio5 {
+	public static void main (String args[]) {
+		Scanner entradaTeclado = new Scanner(System.in);
+
+		
+		int cantPers;
+		
+	
+		System.out.println("indique cantidad de personas");
+		cantPers=entradaTeclado.nextInt();
+		
+		double[][] notas = new double[2][cantPers];
+		
+		//creacion de tabla
+		for(int i=0;i<cantPers;i++) {
+			
+				System.out.println("indique sueldo de trabajador "+(i+1));
+				notas[0][i]=entradaTeclado.nextDouble();
+				System.out.println("indique si el trabajador "+(i+1)+" es hombre (0) o mujer (1)");
+				notas[1][i]=entradaTeclado.nextDouble();
+			
+		}
+	
+		//resultado
+		for(int i=0;i<ALUMNOS;i++) {
+			for(int j=0;j<RESULT;j++) {
+				//System.out.println("nota"+(j+1)+" del alumno "+(1+i)+" = "+notas[i][j]); //debug
+				//parte nota media
+				notaMed=notas[i][j]+notaMed;
+				//parte nota maxima
+				if (notaMax<notas[i][j]) {
+					notaMax=notas[i][j];
+				}
+				//parte nota minima
+				if (notaMin>notas[i][j]) {
+					notaMin=notas[i][j];
+				}
+				
+			}
+			System.out.println("nota media del alumno "+(1+i)+": "+(notaMed/RESULT));
+			notaMed=0;
+			System.out.println("nota maxima del alumno "+(1+i)+": "+(notaMax));
+			notaMax=0;
+			System.out.println("nota minima del alumno "+(1+i)+": "+(notaMin));
+			notaMin=999999;
+		}
+		
+		
+		entradaTeclado.close();
+	}
+}

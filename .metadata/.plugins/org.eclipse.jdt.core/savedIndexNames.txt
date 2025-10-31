@@ -1,0 +1,14 @@
+INDEX VERSION 1.134+C:\Users\DAM1\Documents\javadoc\.metadata\.plugins\org.eclipse.jdt.core
+524495999.index
+310290149.index
+2219720492.index
+4081651642.index
+4169747887.index
+951170407.index
+3774205678.index
+1337361905.index
+1635785749.index
+1865797976.index
+1371566249.index
+620116767.index
+351347389.index
